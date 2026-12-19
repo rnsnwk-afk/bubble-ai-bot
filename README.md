@@ -1,24 +1,26 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 576px)" srcset="docs/readme/compact.svg">
+    <img src="docs/readme/cover.svg" width="100%" alt="Bubble AI — ИИ-ассистент в Telegram">
+  </picture>
+</p>
 
-# Bubble AI
+<p align="center">
+  <a href="https://t.me/BubbleAiChatBot"><img src="docs/readme/demo-violet.svg" alt="Демо" width="105"></a> &nbsp;
+  <a href="#start"><img src="docs/readme/start.svg" alt="Запуск" width="112"></a>
+</p>
 
-**ИИ-ассистент в Telegram: бесплатные и платные нейросети через OpenRouter, веб-поиск, фото и PDF.**
+<p align="center"><strong>ИИ-ассистент в Telegram: бесплатные и платные нейросети через OpenRouter, веб-поиск, фото и PDF.</strong></p>
 
-[![tests](https://github.com/rnsnwk-afk/bubble-ai-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/bubble-ai-bot/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white) ![Telegram Stars](https://img.shields.io/badge/оплата-Telegram%20Stars-F5B700) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
-
-</div>
-
-<p align="center"><a href="https://t.me/BubbleAiChatBot"><img src="https://img.shields.io/badge/Живое_демо-@BubbleAiChatBot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="демо"></a></p>
+<p align="center"><sub>Python · aiogram 3 · Telegram Stars · SQLite · <a href="LICENSE">MIT</a></sub></p>
 
 <p align="center"><b>Попробовать:</b> <a href="https://t.me/BubbleAiChatBot">@BubbleAiChatBot</a>. Просто напиши вопрос. Доступны бесплатные модели; платные и Premium в демо отключены.</p>
 
-<p align="center"><img src="docs/banner.png" width="720" alt="banner"></p>
-
-## Как выглядит
+## <a><img src="docs/readme/robot.svg" width="35" alt="" align="absmiddle"></a>Как выглядит
 
 <p align="center"><img src="docs/chat.png" width="380" alt="чат с ботом"></p>
 
-## Описание
+## <a><img src="docs/readme/robot.svg" width="35" alt="" align="absmiddle"></a>Описание
 
 Чат-бот с выбором нейросети через **OpenRouter**: бесплатные модели (Gemma, Nemotron и другие) доступны всем, топовые платные (Claude Opus, Claude Sonnet, GPT, Gemini, Grok, DeepSeek) открываются в Premium. Бот помнит контекст диалога, отвечает потоком прямо в сообщении, понимает фото и PDF, умеет искать в интернете. Есть дневной лимит и Premium за Telegram Stars. Можно работать напрямую через Claude API, а без ключей включается демо-режим.
 
@@ -69,7 +71,7 @@
 - **Отказ модели:** если ответа нет совсем, пользователь получает понятное сообщение.
 - **Ошибки API:** при 429, 5xx, обрыве сети и других ошибках запрос возвращается в лимит. Если ключ недействителен, админ получает уведомление.
 
-## Надёжность
+## <a><img src="docs/readme/shield.svg" width="35" alt="" align="absmiddle"></a>Надёжность
 
 - **Лимит атомарный:** проверка и списание делаются одним `UPDATE … WHERE n < limit`, и 20 одновременных запросов не пробьют лимит (есть тест).
 - **Один ответ на пользователя за раз.** Пока идёт генерация, новое сообщение получает «я ещё отвечаю».
@@ -77,7 +79,9 @@
 - **Premium применяется один раз.** На pre-checkout сверяются владелец, токен, валюта и сумма.
 - **Ответы Telegram учтены:** ограничения частоты (`retry_after`) соблюдаются, ошибка «message is not modified» не ломает поток.
 
-## Запуск
+<a id="start"></a>
+
+## <a><img src="docs/readme/terminal.svg" width="35" alt="" align="absmiddle"></a>Запуск
 
 ```bash
 pip install -r requirements.txt
@@ -87,7 +91,7 @@ cp .env.example .env         # BOT_TOKEN, ADMIN_IDS, OPENROUTER_API_KEY (или 
 
 Mini App и туннель не нужны, бот работает через long polling.
 
-## Тесты
+## <a><img src="docs/readme/check.svg" width="35" alt="" align="absmiddle"></a>Тесты
 
 ```bash
 python -m unittest -v tests.test_ai    # 33 теста, без Telegram и без внешних API
@@ -107,6 +111,17 @@ python -m unittest -v tests.test_ai    # 33 теста, без Telegram и бе�
 - атомарный лимит, история, Premium;
 - обработчик чата: живые правки и итоговая разметка, лимит, ошибка API без списания, «Стоп» с сохранением части ответа, фото, PDF и текстовые файлы, веб-поиск и глубина только в Premium.
 
+<details>
+<summary>Баннер проекта</summary>
+
+<p align="center"><img src="docs/banner.png" width="720" alt="Bubble AI"></p>
+
+</details>
+
 ---
 
-<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-violet.svg" alt="Написать в Telegram" width="222"></a>
+</p>
+
+[![tests](https://github.com/rnsnwk-afk/bubble-ai-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/bubble-ai-bot/actions/workflows/tests.yml) · [Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
