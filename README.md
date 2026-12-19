@@ -12,7 +12,14 @@
 
 <p align="center"><strong>ИИ-ассистент в Telegram: бесплатные и платные нейросети через OpenRouter, веб-поиск, фото и PDF.</strong></p>
 
-<p align="center"><sub>Python · aiogram 3 · Telegram Stars · SQLite · <a href="LICENSE">MIT</a></sub></p>
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/bubble-ai-bot/actions/workflows/tests.yml"><img src="https://github.com/rnsnwk-afk/bubble-ai-bot/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white" alt="aiogram 3">
+  <img src="https://img.shields.io/badge/Telegram_Stars-F5B700?logo=telegram&logoColor=white" alt="Telegram Stars">
+  <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT"></a>
+</p>
 
 <p align="center"><b>Попробовать:</b> <a href="https://t.me/BubbleAiChatBot">@BubbleAiChatBot</a>. Просто напиши вопрос. Доступны бесплатные модели; платные и Premium в демо отключены.</p>
 
@@ -124,4 +131,4 @@ python -m unittest -v tests.test_ai    # 33 теста, без Telegram и бе�
   <a href="https://t.me/cunemu"><img src="docs/readme/dm-violet.svg" alt="Написать в Telegram" width="222"></a>
 </p>
 
-[![tests](https://github.com/rnsnwk-afk/bubble-ai-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/bubble-ai-bot/actions/workflows/tests.yml) · [Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
+[Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
